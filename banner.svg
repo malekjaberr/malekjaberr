@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Malek Jaber, Backend .NET Developer, Amman, Jordan">
+  <clipPath id="c"><rect width="1200" height="340" rx="16"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="340" fill="#000"/>
+    <g fill="none" stroke="#6b5427" stroke-width="1.5">
+      <circle cx="1200" cy="340" r="90"/><circle cx="1200" cy="340" r="155"/><circle cx="1200" cy="340" r="220"/><circle cx="1200" cy="340" r="285"/>
+    </g>
+    <g fill="none" stroke="#f3e0ae" stroke-width="2.5" stroke-linecap="round">
+      <path d="M1045 340A155 155 0 0 1 1050 301"/><path d="M1009.500 230A220 220 0 0 1 1031.500 198.600"/>
+    </g>
+    <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+      <text x="64" y="150" font-size="80" font-weight="600" letter-spacing="-2" fill="#f8f4ea">Malek Jaber</text>
+      <text x="66" y="208" font-size="34" fill="#d2b45f">Backend .NET Developer</text>
+      <text x="66" y="258" font-size="26" fill="#b5ad9d">Amman, Jordan</text>
+    </g>
+  </g>
+</svg>
